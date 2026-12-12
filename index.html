@@ -322,6 +322,15 @@ footer { color: var(--muted); font-size: .9rem; border-top: 1px solid var(--line
 .bio-lead { display: grid; grid-template-columns: minmax(0, 300px) minmax(0, 1fr); gap: 2rem; align-items: center; }
 .bio-lead img { display: block; width: 100%; height: auto; border-radius: 12px; }
 .bio-lead p { font-size: 1.12rem; }
+/* who-is-George video at the top of the page */
+.who-video { display: flex; flex-direction: column; gap: 1rem; }
+.who-video .sec-head h2 { display: flex; align-items: center; gap: .7rem; }
+.who-video-logo { width: clamp(2.5rem, 5vw, 3.25rem); height: auto; flex: 0 0 auto; border-radius: 50%; }
+@media (max-width: 420px) { .who-video .sec-head h2 { gap: .45rem; } .who-video-logo { width: 2.25rem; } }
+.video-frame { width: 100%; aspect-ratio: 16 / 9; overflow: hidden; border: 1px solid var(--line); border-radius: 16px; background: var(--surface); box-shadow: 0 10px 28px rgba(42,26,22,.12); }
+.video-frame iframe { display: block; width: 100%; height: 100%; border: 0; }
+/* opening line of the biography */
+.bio-intro { margin: 0; font-family: var(--f-display); font-weight: 600; font-size: clamp(1.25rem, 2.8vw, 1.6rem); line-height: 1.65; color: var(--accent); border-inline-start: 4px solid var(--accent); padding-inline-start: 1rem; max-width: 34em; }
 @media (max-width: 700px) { .bio-lead { grid-template-columns: minmax(0, 1fr); } }
 @media (prefers-reduced-motion: reduce) { .reels { scroll-behavior: auto; } }
 </style>
@@ -332,6 +341,7 @@ footer { color: var(--muted); font-size: .9rem; border-top: 1px solid var(--line
     <b>جورج مكرم</b>
     <nav aria-label="أقسام الصفحة">
       <a href="#highlights">أبرز الأعمال</a>
+      <a href="#compositions">مؤلفاته</a>
       <a href="#trends">ترندات</a>
       <a href="#bio">من هو جورج</a>
       <a href="#library">مكتبة الأعمال</a>
@@ -364,6 +374,22 @@ footer { color: var(--muted); font-size: .9rem; border-top: 1px solid var(--line
       <button type="button" class="snd" id="snd" aria-pressed="false" aria-label="تشغيل موسيقى افتتاحية أستوديو بيانيست"><span class="snd-ico" aria-hidden="true">🔊</span><span id="snd-t">اسمع افتتاحية الأستوديو</span></button>
     </figure>
   </div>
+
+  <section id="who-video" class="who-video">
+    <div class="sec-head">
+      <h2><span>من هو الموسيقار جورج مكرم؟</span><img class="who-video-logo" src="img/studio-logo.png" alt="شعار أستوديو بيانيست" width="240" height="240"></h2>
+      <p>الفيديو التعريفي من قناته على يوتيوب.</p>
+    </div>
+    <div class="video-frame">
+      <iframe
+        src="https://www.youtube-nocookie.com/embed/txzfWDFHozY?rel=0"
+        title="جورج مكرم نغم من قلب مصر | George Makram: A music from the heart of Egypt"
+        loading="lazy"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        allowfullscreen></iframe>
+    </div>
+  </section>
 
   <div class="keys-wrap">
     <div class="keys" id="keys" role="group" aria-label="كيبورد تفاعلي"></div>
@@ -429,7 +455,7 @@ footer { color: var(--muted); font-size: .9rem; border-top: 1px solid var(--line
       </li>
       <li class="work">
         <h3>نادر</h3>
-        <p>الموسيقى التصويرية للفيـلم الروائي المصري.</p>
+        <p>الموسيقى التصويرية للفيلم الروائي المصري.</p>
         <div class="links"><a href="https://www.facebook.com/61566918103072/videos/1282941669708354/" target="_blank" rel="noopener">شاهد التحضيرات</a></div>
       </li>
       <li class="work">
@@ -445,6 +471,148 @@ footer { color: var(--muted); font-size: .9rem; border-top: 1px solid var(--line
         </div>
       </li>
     </ul>
+  </section>
+
+  <section id="compositions">
+    <div class="sec-head">
+      <h2>أبرز مؤلفات جورج مكرم الموسيقية</h2>
+      <p>أعمال اختارها جورج بنفسه، وبعدها بقية أعماله مصنفة: موسيقى تصويرية، وألحان وطنية، وترانيم، وتوزيعات.</p>
+    </div>
+
+    <ul class="works">
+      <li class="work">
+        <h3>أحلام وظلام</h3>
+        <p>مقطوعة بتأليف وتوزيع جورج مكرم، وكمان منفرد: أبانوب رشدي.</p>
+        <div class="links"><a href="https://www.youtube.com/watch?v=yXECamwF38Y" target="_blank" rel="noopener">اسمع على يوتيوب</a></div>
+      </li>
+      <li class="work">
+        <h3>الوداع يا أبي</h3>
+        <p>موسيقى تصويرية للبيانو والكمان والعود، تأليف جورج مكرم، وعود وكمان: آندرو ثروت.</p>
+        <div class="links"><a href="https://soundcloud.com/george-makram/piano-violin-oud" target="_blank" rel="noopener">اسمع على ساوند كلاود</a></div>
+      </li>
+      <li class="work">
+        <h3>احتواء</h3>
+        <p>مقطوعة للبيانو والكمان، تأليف جورج مكرم، وكمان: آندرو عاطف، مسجلة في أستوديو بيانيست.</p>
+        <div class="links"><a href="https://www.youtube.com/watch?v=up3Xfq_aj58" target="_blank" rel="noopener">اسمع على يوتيوب</a></div>
+      </li>
+      <li class="work">
+        <h3>حنين الليل</h3>
+        <p>مقطوعة من إصداراته على المنصات.</p>
+        <div class="links"><a href="https://www.youtube.com/watch?v=TvdqATlYsFk" target="_blank" rel="noopener">اسمع على يوتيوب</a></div>
+      </li>
+      <li class="work">
+        <h3>الطمأنينة مع الله <span style="font-family:var(--f-body);font-size:.85rem;font-weight:500;color:var(--muted);white-space:nowrap">Tranquility with God</span></h3>
+        <p>إصدار من أستوديو بيانيست صدر في 2025.</p>
+        <div class="links"><a href="https://www.youtube.com/watch?v=7Ab7uHR6edw" target="_blank" rel="noopener">اسمع على يوتيوب</a></div>
+      </li>
+      <li class="work">
+        <h3>Christmas</h3>
+        <p>عمل لعيد الميلاد، صدر بعنوان «المسيح آتي» في ديسمبر 2025.</p>
+        <div class="links"><a href="https://youtu.be/N8cQXl-wvuk" target="_blank" rel="noopener">اسمع على يوتيوب</a></div>
+      </li>
+    </ul>
+
+    <div class="lib">
+
+      <div class="cat" id="c-films">
+        <h3 class="cat-title">موسيقى الأفلام والدراما</h3>
+        <ul class="works">
+          <li class="work">
+            <h3>مع حفظ الألقاب</h3>
+            <p>الموسيقى التصويرية لفيلم الفنان الكبير محمد صبحي.</p>
+            <div class="links"><a href="https://www.facebook.com/mohamedsobhyofficial/videos/1653737765033997" target="_blank" rel="noopener">شاهد على فيسبوك</a></div>
+          </li>
+          <li class="work">
+            <h3>ملحمة فنان الشعب</h3>
+            <p>ملحمة غنائية في تكريم الفنان محمد صبحي، ألحان وتوزيع وغناء جورج مكرم.</p>
+          </li>
+          <li class="work">
+            <h3>نادر</h3>
+            <p>الموسيقى التصويرية للفيلم الروائي المصري.</p>
+            <div class="links"><a href="https://www.facebook.com/61566918103072/videos/1282941669708354/" target="_blank" rel="noopener">شاهد التحضيرات</a></div>
+          </li>
+          <li class="work">
+            <h3>مسرحية كش ملك</h3>
+            <p>موسيقى الأوبريت والمكساج، على مسرح المركز الكاثوليكي للسينما.</p>
+          </li>
+        </ul>
+      </div>
+
+      <div class="cat" id="c-patriotic">
+        <h3 class="cat-title">أعمال وطنية</h3>
+        <ul class="works">
+          <li class="work">
+            <h3>بلد الأبطال <span style="font-family:var(--f-body);font-size:.85rem;font-weight:600;color:var(--coffee);white-space:nowrap">2021</span></h3>
+            <p>ملحمة وطنية بألحان وتوزيع جورج مكرم، نالت المركز الثاني مناصفة في مسابقة «أنا المصري» بوزارة الثقافة.</p>
+            <div class="links"><a href="https://www.youtube.com/watch?v=WL1RWN_srvE" target="_blank" rel="noopener">اسمع على يوتيوب</a></div>
+          </li>
+          <li class="work">
+            <h3>نفتخر في مملكتنا <span style="font-family:var(--f-body);font-size:.85rem;font-weight:600;color:var(--coffee);white-space:nowrap">2025</span></h3>
+            <p>أغنية اليوم الوطني السعودي.</p>
+            <div class="links"><a href="https://www.youtube.com/watch?v=V-VxO-udvdI" target="_blank" rel="noopener">اسمع على يوتيوب</a></div>
+          </li>
+          <li class="work">
+            <h3>أغنية للرئيس عبد الفتاح السيسي</h3>
+            <p>أغنية وطنية.</p>
+            <div class="links"><a href="https://www.youtube.com/watch?v=be-RxC3RkBQ" target="_blank" rel="noopener">اسمع على يوتيوب</a></div>
+          </li>
+        </ul>
+      </div>
+
+      <div class="cat" id="c-hymns-music">
+        <h3 class="cat-title">ترانيم وأعمال روحية</h3>
+        <ul class="works">
+          <li class="work">
+            <h3>تطلع الأب من السماء</h3>
+            <p>عمل ديني من أعماله.</p>
+            <div class="links"><a href="https://youtu.be/k0BgdSoQwsY" target="_blank" rel="noopener">اسمع على يوتيوب</a></div>
+          </li>
+          <li class="work">
+            <h3>صبرني يا رب</h3>
+            <p>ترنيمة بفكرة جديدة، وتعزية لكل من فقد عزيزاً.</p>
+            <div class="links"><a href="https://www.youtube.com/watch?v=AnGJ5C7awEY" target="_blank" rel="noopener">اسمع على يوتيوب</a></div>
+          </li>
+          <li class="work">
+            <h3>Revolution of Christ Incarnation</h3>
+            <p>موسيقى مسيحية بعنوان The Birth of Light، تأليف جورج مكرم.</p>
+            <div class="links"><a href="https://www.youtube.com/watch?v=l7KfOURe47M" target="_blank" rel="noopener">اسمع على يوتيوب</a></div>
+          </li>
+        </ul>
+      </div>
+
+      <div class="cat" id="c-piano">
+        <h3 class="cat-title">مقطوعات بيانو</h3>
+        <ul class="works">
+          <li class="work">
+            <h3>جودي</h3>
+            <p>مقطوعة كتبها لابنته جودي، رسالة أب لابنته بالبيانو.</p>
+            <div class="links"><a href="https://www.youtube.com/watch?v=p5OTfLKnRmw" target="_blank" rel="noopener">اسمع على يوتيوب</a></div>
+          </li>
+        </ul>
+      </div>
+
+      <div class="cat" id="c-songs-arr">
+        <h3 class="cat-title">أعمال غنائية وتوزيعات</h3>
+        <ul class="works">
+          <li class="work">
+            <h3>الكيادين</h3>
+            <p>أغنية مع محمد البدر، كلمات وألحان وتوزيع جورج مكرم.</p>
+            <div class="links"><a href="https://www.facebook.com/reel/1122103767035308" target="_blank" rel="noopener">شاهد على فيسبوك</a></div>
+          </li>
+          <li class="work">
+            <h3>مهرجان المال الحلال</h3>
+            <p>عمل غنائي من أعماله، بمشاهدات تقارب 4 ملايين.</p>
+            <div class="links"><a href="https://youtu.be/fDA5jxxwcfs" target="_blank" rel="noopener">شاهد على يوتيوب</a></div>
+          </li>
+          <li class="work">
+            <h3>بنلف</h3>
+            <p>توزيع جورج مكرم لأغنية بليغ حمدي، بصوت نرمين أحمد «نيرما».</p>
+            <div class="links"><a href="https://www.youtube.com/watch?v=o5mzhj_l9mQ" target="_blank" rel="noopener">اسمع على يوتيوب</a></div>
+          </li>
+        </ul>
+      </div>
+
+    </div>
   </section>
 
   <section id="trends">
@@ -483,6 +651,7 @@ footer { color: var(--muted); font-size: .9rem; border-top: 1px solid var(--line
   <section id="bio">
     <div class="sec-head"><h2>من هو الفنان جورج مكرم؟</h2></div>
     <div class="bio-story">
+      <p class="bio-intro">جورج مكرم هو مؤلف موسيقي محترف و ملحن و موزع و عازف بيانو</p>
       <div class="bio-lead">
         <img src="img/velvet.jpg" alt="الموسيقار جورج مكرم يعزف على البيانو أمام ستارة مخمل حمراء" loading="lazy">
         <p>وُلد الفنان جورج مكرم في محافظة بني سويف عام 1988. لم يدرس الموسيقى دراسة أكاديمية، لكنه أحبها منذ صغره، وتعلّمها بأذنه وشغفه من أعمال الموسيقار عمر خيرت.</p>
@@ -814,7 +983,7 @@ footer { color: var(--muted); font-size: .9rem; border-top: 1px solid var(--line
 
 <script>
   // WhatsApp number in international format without plus or spaces.
-  var WHATSAPP = "201554117867";
+  var WHATSAPP = "201282326238";
   // fonts load after the page is drawn, so a slow connection never leaves a blank screen
   (function () { var f = document.getElementById('gf'); if (f) f.media = 'all'; })();
 
